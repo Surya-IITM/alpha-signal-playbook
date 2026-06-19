@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Data / output files
+verbose_output*.csv
+verbose_out*.txt
+plot_out*.txt
+analysis_out*.txt
+dataset.csv
+
+# Generated analysis output folders
+asset_analysis_output/
+asset_signal_output/
+plotly_output/
+
+# Generated plot images
+*.png
+
+# Office temp files
+~$*.xlsx
+~$*.docx
+~$*.pptx
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.suo
+*.user

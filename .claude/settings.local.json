@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c ':*)",
+      "Bash(python runner.py dataset_quantguildapp.csv ED23B035.py)",
+      "Bash(python3 -c ':*)",
+      "Bash(python -c \"import pandas as pd; df = pd.read_csv\\('dataset_quantguildapp.csv'\\); print\\(df.shape\\); print\\([c for c in df.columns if 'Solaris' in c]\\)\")",
+      "Bash(python -c \"import pandas as pd; df = pd.read_csv\\('dataset_quantguildapp.csv'\\); cols = [c for c in df.columns if 'Valyrian' in c]; print\\(cols\\); print\\(df.shape\\); print\\(df[cols].head\\(\\)\\)\")",
+      "Bash(py -c ':*)",
+      "Bash(python -)",
+      "Bash(py)",
+      "Bash(py -c \"print\\('hello'\\)\")",
+      "Bash(py sweep_hb.py)"
+    ]
+  }
+}
